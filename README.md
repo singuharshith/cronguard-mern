@@ -129,7 +129,7 @@ To create a production frontend bundle, run `npm run build` in `client`. Start t
 
 ## 7. Screenshots / Demo
 
-Add your screenshots to the repository's `docs/` directory and replace these placeholders:
+Live dashboard and execution history screenshots are stored in `docs/`:
 
 ![CronGuard dashboard](./docs/cronguard-dashboard.png)
 
